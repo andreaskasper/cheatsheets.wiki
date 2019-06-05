@@ -7,6 +7,20 @@ ffmpeg -i inputfile.mp4 \
 -segment_list file-1080k.m3u8 \
 -segment_time 10 \
 file-1080k-%05d.ts
+
+ffmpeg -i inputfile.mp4 \
+-c:v libx264 -c:a aac \
+-f segment \
+-segment_list file-1080k.m3u8 \
+-segment_time 10 \
+file-360k-%05d.ts
+
+ffmpeg -i inputfile.mp4 \
+-c:v libx264 -c:a aac \
+-f segment \
+-segment_list file-1080k.m3u8 \
+-segment_time 10 \
+file-120k-%05d.ts
 ```
 
 **playlist.m3u8**
