@@ -39,8 +39,9 @@ file-360p.m3u8
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=64000
 file-120p.m3u8
 ```
-
+player.html
 ```html
+<script src="video.js"></script>
 <video width="1920" height="1080" controls>
     <source src="playlist.m3u8" type="application/x-mpegURL">
 </video>
