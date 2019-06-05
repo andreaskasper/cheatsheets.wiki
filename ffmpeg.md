@@ -2,6 +2,7 @@
 
 ```sh
 ffmpeg -i inputfile.mp4 \
+-r 60 \
 -c:v libx264 -c:a aac \
 -f segment \
 -segment_list file-1080k.m3u8 \
@@ -9,6 +10,7 @@ ffmpeg -i inputfile.mp4 \
 file-1080k-%05d.ts
 
 ffmpeg -i inputfile.mp4 \
+-r 30 \
 -c:v libx264 -c:a aac \
 -f segment \
 -segment_list file-1080k.m3u8 \
@@ -16,6 +18,7 @@ ffmpeg -i inputfile.mp4 \
 file-360k-%05d.ts
 
 ffmpeg -i inputfile.mp4 \
+-r 30 \
 -c:v libx264 -c:a aac \
 -f segment \
 -segment_list file-1080k.m3u8 \
