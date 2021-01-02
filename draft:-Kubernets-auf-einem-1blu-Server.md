@@ -48,5 +48,6 @@ docker run -d \
   -v /var/docker/portainer/data:/data \
   portainer/portainer-ce
 
-
+nano /etc/systemd/system/kubelet.service.d/10-kubeadm.conf
+Zeile hinzufügen
 Environment="cgroup-driver=systemd/cgroup-driver=cgroupfs"
