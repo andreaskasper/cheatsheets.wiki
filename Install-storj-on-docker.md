@@ -7,7 +7,7 @@ https://docs.storj.io/node/dependencies/identity
 
 ```sh
 docker run -it --rm \
---mount type=bind,source="/var/docker/storj/identity/hdfv01/",destination=/app/identity/ \
+--mount type=bind,source="/var/docker/storj/identity/",destination=/app/identity/ \
 --mount type=bind,source="/var/docker/storj/data/",destination=/app/config/ \
 debian
 ```
