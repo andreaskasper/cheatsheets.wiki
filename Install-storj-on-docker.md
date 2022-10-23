@@ -22,5 +22,9 @@ sudo mv identity /usr/local/bin/identity
 
 sudo identity create storagenode
 
+cd /root/.local/share/storj/identity/storagenode/
+```
 
+```sh
+identity authorize storagenode <email:characterstring>
 ```
