@@ -40,6 +40,9 @@ identity create storagenode
 cd /root/.local/share/storj/identity/storagenode/
 ```
 
+Create a node:
+https://www.storj.io/host-a-node
+
 ```sh
 identity authorize storagenode <email:characterstring>
 ```
