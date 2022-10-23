@@ -10,18 +10,37 @@ docker run -it --rm \
 --mount type=bind,source="/var/docker/storj/identity/hdfv01/",destination=/app/identity/ \
 --mount type=bind,source="/var/docker/storj/data/",destination=/app/config/ \
 debian
+```
 
+```sh
 sudo apt-get update
+```
 
+```sh
 sudo apt-get install -y curl zip
+```
 
+```sh
 curl -L https://github.com/storj/storj/releases/latest/download/identity_linux_amd64.zip -o identity_linux_amd64.zip
+```
+
+```sh
 unzip -o identity_linux_amd64.zip
+```
+
+```sh
 chmod +x identity
+```
+
+```sh
 sudo mv identity /usr/local/bin/identity
+```
 
+```sh
 sudo identity create storagenode
+```
 
+```sh
 cd /root/.local/share/storj/identity/storagenode/
 ```
 
