@@ -13,11 +13,7 @@ debian
 ```
 
 ```sh
-sudo apt-get update
-```
-
-```sh
-sudo apt-get install -y curl zip
+apt-get update && apt-get install -y curl zip
 ```
 
 ```sh
@@ -33,11 +29,11 @@ chmod +x identity
 ```
 
 ```sh
-sudo mv identity /usr/local/bin/identity
+mv identity /usr/local/bin/identity
 ```
 
 ```sh
-sudo identity create storagenode
+identity create storagenode
 ```
 
 ```sh
