@@ -13,7 +13,7 @@ debian
 
 sudo apt-get update
 
-sudo apt-get install curl zip
+sudo apt-get install -y curl zip
 
 curl -L https://github.com/storj/storj/releases/latest/download/identity_linux_amd64.zip -o identity_linux_amd64.zip
 unzip -o identity_linux_amd64.zip
